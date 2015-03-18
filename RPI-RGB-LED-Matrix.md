@@ -1,7 +1,3 @@
-## Product Specification
-
-![](https://github.com/makerfire/rpi-demo/blob/master/img/rgb-0.png)
-
 ## Produce Overview
 
 The Matrix LED module is specifically designed for Raspberry Pi. The module with 8X8 Matrix LED. User can custom display content through programming. Pay attention, the module do not include driver board. You have to cooperate with **Infinity cascade IO expand module**. 
@@ -19,6 +15,10 @@ The Infinity cascade IO expand module is specifically designed for Raspberry Pi.
 * Ultrathin
 * Plug and Play
 * No wire needed
+
+## Product Specification
+
+![](https://github.com/makerfire/rpi-demo/blob/master/img/rgb-0.png)
 
 ## Product Parameters
 
@@ -50,3 +50,6 @@ For the Raspberry Pi Model B+ ,just Insert These Two Module like The picture Bel
 For the Raspberry Pi Model B ,just Insert These Two Module like The picture Below
 ![](https://github.com/makerfire/rpi-demo/blob/master/img/rgb-5.jpg)
 
+## Demo source code
+
+Four kind of demo source codes is provided in [github](https://github.com/makerfire/rpi-demo/tree/master/rgb-led-matrix)
